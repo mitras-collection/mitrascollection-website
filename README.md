@@ -81,15 +81,23 @@ changes, keep this format: country code followed by the full number.
 
 Current images in use:
 
+- `logo-mark.png` — the brand mark (overlapping-hands dove) shown in the header & footer
+- `favicon.png` — square version of the mark, used as the browser-tab icon
 - `banner-elevate.jpg` — social-share / preview image
 - `shop-interior-1.jpg` — wide "inside the store" band
 - `poster-collection.jpg` — rentals section poster (shows the logo)
 - `shop-interior-2-crop.jpg`, `shop-front-night.jpg`, `storefront-day.jpg` — gallery
-- `favicon.svg` — the little browser-tab icon
+
+### Changing the logo
+
+The header and footer both use `images/logo-mark.png`, and the browser-tab icon
+uses `images/favicon.png` (a square crop of the same mark). To update the logo,
+replace those two files (keep the names), or point the `<img class="brand__mark">`
+tags and the favicon `<link>` in `index.html` at new files. The "Mitra's /
+COLLECTION" wordmark beside the mark is styled text (`.brand__name` /
+`.brand__sub` in `styles.css`), not part of the image.
 
 ## Notes
 
-- The logo mark in the header/footer is drawn in code (SVG) so it stays crisp
-  at any size; the photographed logo also appears on the storefront and poster
-  images.
 - No tracking, no cookies, no external scripts — only Google Fonts are loaded.
+# mitrascollection-website

@@ -115,7 +115,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 600; }
 
 /* Brand / logo */
 .brand { display: inline-flex; align-items: center; gap: 12px; }
-.brand__mark { width: 52px; height: 34px; flex: none; filter: drop-shadow(0 1px 1px rgba(0,0,0,.08)); }
+.brand__mark { width: auto; height: 40px; flex: none; filter: drop-shadow(0 1px 1px rgba(0,0,0,.08)); }
 .brand__text { display: flex; flex-direction: column; line-height: 1; }
 .brand__name { font-family: var(--script); font-size: 1.85rem; color: var(--royal); line-height: .8; }
 .brand__sub { font-family: var(--sans); font-weight: 500; font-size: .58rem; letter-spacing: .42em; text-transform: uppercase; color: var(--navy-deep); padding-left: 3px; }
